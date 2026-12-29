@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.6.1](https://github.com/jwt/ruby-jwt/compare/v3.6.0...v3.6.1) (2026-12-29)
+
+
+### Fixes and enhancements
+
+* don't write kid_generator into the caller's JWK options ([#867](https://github.com/jwt/ruby-jwt/issues/867)) (@EZA2405) ([ceba8cf](https://github.com/jwt/ruby-jwt/commit/ceba8cfce6df09237d556a2dec4bdf4278eaf100))
+
 ## [3.6.0](https://github.com/jwt/ruby-jwt/compare/v3.5.0...v3.6.0) (2026-12-28)
 
 
